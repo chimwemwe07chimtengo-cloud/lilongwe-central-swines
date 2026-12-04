@@ -2,33 +2,34 @@
 
 Responsive showcase website prototype based on the supplied 21-page Canva design.
 
-## Experience map
-The site uses connected hash routes to present the 21-screen customer and staff journey:
+## 21 connected experience screens
 1. Home
-2. Services
-3. Pork catalogue
-4. Product categories and search
-5. Product detail
-6. Cart
-7. Customer details
-8. Delivery and fulfilment details
-9. Payment selection
-10. Mobile money preference
-11. Cash on delivery preference
-12. Bank transfer preference
-13. Order review
-14. Demo order outcome / payment pending
+2. Our services
+3. Pork catalogue and category search
+4. Product detail, weight and preparation
+5. Shopping cart
+6. Customer and delivery details
+7. Payment method selection
+8. TNM Mpamba / Airtel Money preference
+9. Cash-on-delivery preference
+10. Bank-transfer information
+11. Order review
+12. Payment pending
+13. Order confirmed demo
+14. Payment declined demo
 15. Vacancies
 16. Employee portal
 17. Employee login
-18. Password recovery and registration
-19. Contact
-20. About
-21. Services and reasons to choose LCS
+18. Password recovery
+19. Employee registration
+20. Contact
+21. About and business information
+
+These are connected views within one responsive website rather than 21 separate HTML files. The original design's shared catalogue and navigation elements are reused across the journey.
 
 ## Important limitations
 - This is a front-end showcase, not a production ordering system.
-- Cart data is held only in the current browser session.
+- Cart and demo details are held only in the current browser session.
 - No real order is sent, no stock is reserved, and no payment is collected.
 - Do not enter mobile money PINs, passwords, bank credentials, or other secrets.
 - Employee login, registration, password recovery and recruitment tracking are visual placeholders. They need a secure backend and access controls before real use.
@@ -44,4 +45,4 @@ The site uses connected hash routes to present the 21-screen customer and staff 
 - Instagram: https://www.instagram.com/lilongwecentralswines
 
 ## Preview
-Enable GitHub Pages from the repository settings to publish a static preview, or open `index.html` through a static web server.
+Enable GitHub Pages from repository settings to publish a static preview, or open `index.html` through a static web server.

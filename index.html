@@ -1,57 +1,27 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#163d2b">
-  <meta name="description" content="Lilongwe Central Swines — quality pork products and dependable service in Lilongwe, Malawi.">
-  <title>Lilongwe Central Swines | Quality You Can Trust</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#163d2b">
+<meta name="description" content="Lilongwe Central Swines — pig farming, breeding, pig feed and quality pork in Lilongwe, Malawi.">
+<title>Lilongwe Central Swines</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site-header">
-  <a class="brand" href="index.html"><span class="brand-mark">LCS</span><span><strong>LILONGWE CENTRAL</strong><small>SWINES</small></span></a>
-  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-  <nav class="main-nav">
-    <a class="active" href="index.html">Home</a><a href="about.html">About</a><a href="order.html">Order</a><a href="contact.html">Contact</a>
-    <a class="nav-cta" href="order.html">Explore products</a>
-  </nav>
+<header class="topbar">
+<a class="brand" href="#/home" aria-label="Lilongwe Central Swines home"><span class="brand-mark">LCS</span><span class="brand-name"><b>LILONGWE CENTRAL</b><small>SWINES</small></span></a>
+<button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+<nav id="main-nav" class="main-nav">
+<a href="#/home">Home</a><a href="#/services">Our Services</a><a href="#/catalogue">Order Pork</a><a href="#/vacancies">Vacancies</a><a href="#/contact">Contact Us</a><a href="#/about">About Us</a><a class="nav-employee" href="#/employee">Employees</a>
+</nav>
+<a class="cart-link" href="#/cart" aria-label="Shopping cart">Cart <span id="cart-count">0</span></a>
 </header>
-<main>
-  <section class="hero">
-    <div class="hero-copy">
-      <span class="eyebrow">LILONGWE, MALAWI · YOUR TRUSTED PORK PARTNER</span>
-      <h1>Quality you can taste.<br><em>Trust you can count on.</em></h1>
-      <p>Discover quality pork products and a service experience built around freshness, care and reliability.</p>
-      <div class="hero-actions"><a class="button button-gold" href="order.html">Explore our products <span>→</span></a><a class="text-link light-link" href="about.html">Get to know us</a></div>
-      <div class="hero-note"><span class="note-dot"></span> Proudly serving the Lilongwe community</div>
-    </div>
-    <div class="hero-photo" role="img" aria-label="Prepared pork dish on a dining table"><div class="photo-caption"><small>OUR COMMITMENT</small><strong>Quality in every detail.</strong></div></div>
-  </section>
-  <section class="intro section-wrap">
-    <div><span class="eyebrow">WELCOME TO LCS</span><h2>Good food begins<br>with <em>good standards.</em></h2></div>
-    <div class="intro-text"><p>At Lilongwe Central Swines, we believe customers deserve quality, clear communication and dependable service. Our showcase introduces our products and makes it easier to explore how to get in touch.</p><a class="text-link" href="about.html">Discover our story <span>→</span></a></div>
-  </section>
-  <section class="products-section">
-    <div class="section-wrap">
-      <div class="section-heading"><div><span class="eyebrow">FROM OUR SELECTION</span><h2>Explore our <em>products.</em></h2></div><a class="text-link" href="order.html">View ordering demo <span>→</span></a></div>
-      <div class="filter-row" aria-label="Filter products"><button class="filter active" data-filter="all">All products</button><button class="filter" data-filter="fresh">Fresh cuts</button><button class="filter" data-filter="prepared">Prepared</button></div>
-      <div class="product-grid">
-        <article class="product-card" data-category="fresh"><div class="product-image image-one"><span>FRESH CUT</span></div><div class="product-info"><div><h3>Pork Chops</h3><p>A versatile cut for family meals.</p></div><a href="order.html?product=Pork%20Chops" aria-label="Explore Pork Chops">↗</a></div></article>
-        <article class="product-card" data-category="fresh"><div class="product-image image-two"><span>FRESH CUT</span></div><div class="product-info"><div><h3>Pork Ribs</h3><p>Ideal for sharing and special meals.</p></div><a href="order.html?product=Pork%20Ribs" aria-label="Explore Pork Ribs">↗</a></div></article>
-        <article class="product-card" data-category="prepared"><div class="product-image image-three"><span>PREPARED</span></div><div class="product-info"><div><h3>Pork Sausages</h3><p>A convenient choice for any occasion.</p></div><a href="order.html?product=Pork%20Sausages" aria-label="Explore Pork Sausages">↗</a></div></article>
-        <article class="product-card" data-category="fresh"><div class="product-image image-four"><span>FRESH CUT</span></div><div class="product-info"><div><h3>Pork Belly</h3><p>A flavourful option for varied recipes.</p></div><a href="order.html?product=Pork%20Belly" aria-label="Explore Pork Belly">↗</a></div></article>
-      </div>
-      <p class="demo-note">Product examples and photographs on this preview are illustrative. Confirm availability and details directly with LCS.</p>
-    </div>
-  </section>
-  <section class="promise section-wrap"><div class="promise-image"></div><div class="promise-copy"><span class="eyebrow">THE LCS DIFFERENCE</span><h2>Built on care.<br><em>Driven by quality.</em></h2><p>We aim to make every interaction straightforward — from discovering our range to asking a question or arranging collection.</p><ul class="check-list"><li>Customer-focused service</li><li>Clear communication</li><li>Convenient collection and delivery options</li></ul><a class="button button-green" href="about.html">More about LCS <span>→</span></a></div></section>
-  <section class="order-band"><div><span class="eyebrow">READY TO EXPLORE?</span><h2>Your next order<br>starts <em>right here.</em></h2></div><a class="button button-gold" href="order.html">Start order demo <span>→</span></a></section>
-  <section class="careers section-wrap"><div><span class="eyebrow">GROW WITH US</span><h2>Interested in joining<br><em>our team?</em></h2></div><div><p>We welcome enquiries from people interested in opportunities with Lilongwe Central Swines. Send us a message and introduce yourself.</p><a class="text-link" href="contact.html?subject=Career%20enquiry">Make an enquiry <span>→</span></a></div></section>
-</main>
-<footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark">LCS</span><span><strong>LILONGWE CENTRAL</strong><small>SWINES</small></span></a><p>Quality, care and service in Lilongwe, Malawi.</p><div class="footer-links"><a href="about.html">About</a><a href="order.html">Order demo</a><a href="contact.html">Contact</a><a href="https://www.facebook.com/profile.php?id=61596700494444" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/lilongwecentralswines" target="_blank" rel="noopener">Instagram</a></div><small class="copyright">© <span data-year></span> Lilongwe Central Swines · Showcase preview</small></footer>
+<main id="app" tabindex="-1"><div class="loading">Loading Lilongwe Central Swines…</div></main>
+<footer class="footer">
+<div class="footer-top"><a class="brand footer-brand" href="#/home"><span class="brand-mark">LCS</span><span class="brand-name"><b>LILONGWE CENTRAL</b><small>SWINES</small></span></a><p>Quality-focused pig farming and pork supply in Lilongwe, Malawi.</p><div class="footer-contact"><a href="tel:+265988201807">+265 988 20 18 07</a><a href="mailto:chipojolaenterprises@gmail.com">chipojolaenterprises@gmail.com</a></div></div>
+<div class="footer-bottom"><span>© <span id="year"></span> Lilongwe Central Swines. All rights reserved.</span><span>Showcase preview · Demo transactions only</span><div><a href="#/about">About</a><a href="#/contact">Contact</a><a href="https://www.facebook.com/profile.php?id=61596700494444" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/lilongwecentralswines" target="_blank" rel="noopener">Instagram</a></div></div>
+</footer>
 <script src="script.js"></script>
 </body></html>

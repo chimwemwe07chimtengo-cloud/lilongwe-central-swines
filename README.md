@@ -1,6 +1,6 @@
-# Lilongwe Central Swines
+# Central Swines
 
-A responsive showcase website prototype for Lilongwe Central Swines.
+A responsive showcase website prototype for Central Swines.
 
 ## Status
 This is a test/demo website. Product imagery and content are illustrative placeholders until approved business assets and final copy are supplied. Ordering, contact and payment interactions are demonstrations only; no real orders or payments are processed.
